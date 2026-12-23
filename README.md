@@ -2,7 +2,7 @@
 
 A Master 2 ESE mini-project: can an LLM assistant, using the **REA** (Reverse Engineer Anything) skill connected through **MCP** to a **Ghidra** server, help us understand a Windows executable *reliably and verifiably*? The target was the Windows client of the open-source FPS **AssaultCube 1.3.0.2**, analysed statically and locally (no debugger attached to the game, no injection, no cheating, no multiplayer). The game binary was never modified.
 
-**Team:** KHOUMARI Adam, SELLAMI Houssem, HAMZA Sofiane, BELARIBI Mohamed. <!-- TODO (owner): who did what -->
+**Team:** KHOUMARI Adam, SELLAMI Houssem, HAMZA Sofiane, BELARIBI Mohamed.
 
 > **Not included:** AssaultCube itself (game files and executable), Ghidra decompiler output and a copy of the game's source. This repository contains only our own report, slides, tools, tests and notes. To use the maze editor you need your own copy of AssaultCube 1.3.0.2.
 
@@ -36,7 +36,7 @@ python -B -m unittest discover -s tests -q      # 38 tests
 
 Both commands were run while preparing this repository: the 38 tests pass **without** the game installed, and the parser prints the summary of the synthetic fixture.
 
-Regenerating slides and report PDFs (`presentation/.build/build_deck.py`, `build_report.py`) needs extra Python packages that are not documented here. TODO (owner): list them.
+Regenerating slides and report PDFs (`presentation/.build/build_deck.py`, `build_report.py`) needs extra Python packages that are not documented here.
 
 ## Documents (in French)
 
@@ -62,10 +62,10 @@ output/         PDFs, PPTX, video    RAPPORT.md     report source
 
 Educational, local, static analysis of an open-source game, in line with the interoperability purpose of the report (section 2.2). Do not use these tools on online servers or to cheat.
 
-## What I learned
+## Main lesson
 
-TODO (owner): write your own lessons. Per the report: an LLM alone can state wrong things with confidence, so every claim was tied to traceable evidence, and "understanding a format means being able to write it".
+An LLM alone can state wrong things with confidence, so every claim in the report is tied to traceable evidence. Understanding a format means being able to write it.
 
 ## License
 
-TODO (owner): choose a license for your own code and documents. AssaultCube and its assets keep their own licenses and are not distributed here. The Inter font in `presentation/assets` keeps its SIL OFL license ([Inter-OFL.txt](presentation/assets/Inter-OFL.txt)).
+No open-source license is declared for this team project. AssaultCube and its assets keep their own licenses and are not distributed here. The Inter font in `presentation/assets` keeps its SIL OFL license ([Inter-OFL.txt](presentation/assets/Inter-OFL.txt)).
