@@ -1,0 +1,9 @@
+{
+  "result": {
+    "path": "D:\\telechargement\\9raya\\TP_RE\\miniprojet\\AssaultCube 1.3.0.2\\bin_win32\\ac_client.exe",
+    "sha256": "5b588e6ff7710fa0170553506a50bfa14750ccb438a154e4ea0e0b1ba621cefb",
+    "kind": "executable",
+    "format": "pe",
+    "architecture": "x86"
+  }
+}

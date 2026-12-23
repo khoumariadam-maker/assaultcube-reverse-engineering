@@ -1,0 +1,32 @@
+AssaultCube offline replay summary
+File: examples\synthetic_match.dmo
+SYNTHETIC TEACHING FIXTURE - not a recorded game
+Validation: gzip integrity, 428-byte header and record framing passed
+Format: demo version 2, protocol 1300
+Description: [SYNTHETIC FIXTURE] DM / ac_desert / classroom example
+Header player list: Student_A Student_B
+Map: ac_desert | Mode: Deathmatch (2) | Revision: 7
+Recorded game-time span: 02:00.000 (includes intermission)
+Normal records: 6 | Channels: 1=6
+Channel-1 message coverage: complete for this file
+Decoded messages: 20 | Fully decoded message frames: 6/6
+Event summary (decoded observations):
+  Kills: 2 | Deaths: 3 | Suicides: 1
+  Damage messages: 2 | Incoming hit damage: 38 (not health loss)
+  Reloads: 1 | Shot-effect messages: 2
+Message counts:
+  SV_CLIENT: 1
+  SV_DAMAGE: 2
+  SV_DIED: 3
+  SV_INITCLIENT: 2
+  SV_ITEMLIST: 1
+  SV_MAPCHANGE: 1
+  SV_PAUSEMODE: 1
+  SV_RELOAD: 1
+  SV_RESUME: 1
+  SV_SERVERMODE: 1
+  SV_SHOTFX: 2
+  SV_TEXT: 1
+  SV_TIMEUP: 2
+  SV_WELCOME: 1
+Final digest/signature: present, authentication not verified

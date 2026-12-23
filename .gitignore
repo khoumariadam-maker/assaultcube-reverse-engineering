@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+# Third-party game files are NOT part of this repo
+AssaultCube*/
+*.exe
+*.dll
+# Local profiles and generated maps
+.profile/
+ese_*.cgz
+ese_*.cfg
+Thumbs.db
+.DS_Store

@@ -1,0 +1,6 @@
+{
+  "address": "0x004B6540",
+  "excerpt": "else if (bVar10 == 0xff) {\n  ...\n  for (uVar9 = (uint)*pbVar12; uVar9 != 0; ...)",
+  "explanation": "FF tells the game to copy the previous cell. The next byte gives the number of copies.",
+  "sources": ["evidence/showcase/decoder-ghidra.json", "evidence/showcase/loader-ghidra.json"]
+}

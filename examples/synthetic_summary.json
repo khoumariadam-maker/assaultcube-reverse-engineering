@@ -1,0 +1,101 @@
+{
+  "file": "examples\\synthetic_match.dmo",
+  "synthetic_fixture": true,
+  "header": {
+    "magic": "ASSAULTCUBE_DEMO",
+    "size": 428,
+    "version": 2,
+    "protocol": 1300,
+    "description": "[SYNTHETIC FIXTURE] DM / ac_desert / classroom example",
+    "player_list": "Student_A Student_B"
+  },
+  "validation": {
+    "gzip_crc_and_size": "passed",
+    "header_and_frames": "passed",
+    "uncompressed_bytes": 831
+  },
+  "maps": [
+    {
+      "timestamp_ms": 0,
+      "map": "ac_desert",
+      "mode_id": 2,
+      "mode": "Deathmatch",
+      "download_size": 0,
+      "revision": 7,
+      "salt": 12345
+    }
+  ],
+  "duration": {
+    "milliseconds": 120000,
+    "first_timestamp_ms": 0,
+    "last_timestamp_ms": 120000,
+    "minimum_timestamp_ms": 0,
+    "maximum_timestamp_ms": 120000,
+    "definition": "maximum minus minimum normal-record game milliseconds; includes intermission",
+    "timestamp_regressions": 0
+  },
+  "frames": {
+    "normal_records": 6,
+    "payload_bytes": 231,
+    "by_channel": {
+      "1": 6
+    }
+  },
+  "message_coverage": {
+    "scope": "channel 1 only; channel 0 positions and channel 2 files are opaque",
+    "complete": true,
+    "fully_decoded_frames": 6,
+    "channel_1_frames": 6,
+    "decoded_messages": 20,
+    "unsupported_payloads": 0,
+    "undecoded_bytes": 0,
+    "issue_examples": []
+  },
+  "message_counts": {
+    "SV_CLIENT": 1,
+    "SV_DAMAGE": 2,
+    "SV_DIED": 3,
+    "SV_INITCLIENT": 2,
+    "SV_ITEMLIST": 1,
+    "SV_MAPCHANGE": 1,
+    "SV_PAUSEMODE": 1,
+    "SV_RELOAD": 1,
+    "SV_RESUME": 1,
+    "SV_SERVERMODE": 1,
+    "SV_SHOTFX": 2,
+    "SV_TEXT": 1,
+    "SV_TIMEUP": 2,
+    "SV_WELCOME": 1
+  },
+  "events": {
+    "kill_events": 2,
+    "death_events": 3,
+    "suicides": 1,
+    "unattributed_deaths": 0,
+    "damage_events": 2,
+    "incoming_hit_damage": 38,
+    "reloads": 1,
+    "shot_effects": 2
+  },
+  "client_slots": [
+    {
+      "id": 0,
+      "last_seen_name": "Student_A"
+    },
+    {
+      "id": 1,
+      "last_seen_name": "Student_B"
+    }
+  ],
+  "last_reported_clock": {
+    "current_game_ms": 120000,
+    "game_limit_ms": 120000
+  },
+  "final_record": {
+    "present": true,
+    "digest_hex": "000000000000000000000000000000000000000000000000",
+    "signature_hex": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+    "authentication": "not verified"
+  },
+  "notes": []
+}

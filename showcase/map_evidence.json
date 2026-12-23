@@ -1,0 +1,7 @@
+{
+  "summary": "The decoder reads FF as a repeat marker. The next byte gives the number of copies of the previous cell.",
+  "excerpt": "else if (bVar10 == 0xff) {\n  ...\n  for (uVar9 = (uint)*pbVar12; uVar9 != 0; uVar9 = uVar9 - 1) {",
+  "address": "0x004B6540",
+  "evidence_id": "ev_d71f15e3937f415c782077717c72a50525cc8cf4acd1ea13c547f71b42fe605f",
+  "artifact": "evidence/showcase/decoder-ghidra.json"
+}

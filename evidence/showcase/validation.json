@@ -1,0 +1,21 @@
+{
+  "game": "AssaultCube 1.3.0.2 Windows x86",
+  "gpu": "Intel HD Graphics 520",
+  "sha256": "5b588e6ff7710fa0170553506a50bfa14750ccb438a154e4ea0e0b1ba621cefb",
+  "same_spawn_xy": [14.0, 34.0],
+  "doorway_square": "F7",
+  "rendered_reference_pair": [
+    {"map": "ese_maze_open", "image": "open.jpg", "observation": "The direct opening is visible."},
+    {"map": "ese_maze_closed", "image": "closed.jpg", "observation": "The direct opening is replaced by a wall."}
+  ],
+  "additional_layouts": [
+    {"map": "ese_validation_1", "build_and_verify_ms": 29.4, "stock_map_read_ms": 35, "grid_route_steps": 9},
+    {"map": "ese_validation_2", "build_and_verify_ms": 16.2, "stock_map_read_ms": 15, "grid_route_steps": 15}
+  ],
+  "references_read_in_sequence_ms": {"ese_maze_open": 50, "ese_maze_closed": 3},
+  "game_log_for_additional_layouts": "additional-layouts.log",
+  "game_log_for_reference_pair": "capture-pair.log",
+  "checks_passed": 38,
+  "movement_result": "Inconclusive. Automated keyboard runs did not reliably move the player east from the spawn. The direct crossing, blocked crossing, and alternate walking route remain live observations.",
+  "backup_video": "Annotated stills and byte evidence. It does not show continuous player motion."
+}
